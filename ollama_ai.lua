@@ -22,12 +22,12 @@ if confighelp then
     model = "phi3:mini";
     max_tokens = 150;
     temperature = 0.0;
-    timeout = 45s;
+    timeout = 90s;
     cache_prefix = "rsollama";
     min_score = 4.0;
     max_score = 10.0;
     spam_threshold = 0.6;
-    max_content_words = 100;
+    max_content_words = 200;
     min_words = 5;
     
     # YENİ: Akıllı tarama koşulları - SADECE skor 4-10 arası VE (link VEYA ek) varsa tara
